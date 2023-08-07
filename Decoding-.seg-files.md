@@ -32,3 +32,7 @@ Notice how this file contains `0013`
 # Other clues
 
 There are often sections of repeating `AA`, `AB`. I'm under the inclination that this could be silence in the audio?
+
+**Female1/157.seg**
+
+![image](https://github.com/Rail-Announcements/ketech-llpa-announcements/assets/7406822/ae545479-ddf1-4008-ba96-d62f0219c542)
