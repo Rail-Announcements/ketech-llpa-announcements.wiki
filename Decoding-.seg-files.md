@@ -28,3 +28,7 @@ Notice how this file contains `0013`
 0x00 - 0x03           Audio file identifier (not always accurate to naming)
 ???
 ```
+
+# Other clues
+
+There are often sections of repeating `AA`, `AB`. I'm under the inclination that this could be silence in the audio?
