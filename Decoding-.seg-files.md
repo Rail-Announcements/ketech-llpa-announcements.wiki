@@ -25,6 +25,6 @@ Notice how this file contains `0013`
 ## Format
 
 ```
-Bytes 0-3           Audio file identifier (not always accurate to naming)
+0x00 - 0x03           Audio file identifier (not always accurate to naming)
 ???
 ```
